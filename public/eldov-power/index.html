@@ -39,7 +39,7 @@ img{display:block;max-width:100%}
 .lockup .words{display:flex;flex-direction:column;line-height:1;padding-left:14px;border-left:1.5px solid var(--black)}
 .lockup .w1{font-family:var(--serif);font-weight:700;font-size:2.05rem;letter-spacing:.06em;color:var(--black)}
 .lockup .w2{font-family:var(--serif);font-weight:700;font-size:.66rem;letter-spacing:.31em;color:var(--gold-d);margin-top:7px}
-.mark-e{fill:var(--black)}.mark-p{fill:var(--gold)}
+.mark-e{fill:var(--mk-e,var(--black))}.mark-p{fill:var(--gold)}
 .on-dark .mark-e{fill:var(--white)}
 .on-dark .words{border-color:#4a4a4d}.on-dark .w1{color:var(--white)}.on-dark .w2{color:var(--gold)}
 
@@ -324,6 +324,105 @@ footer{background:var(--black);color:#bdbcb6;overflow:hidden}
   section{padding:80px 0}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.hero h1 .ln span{transform:none}.ghost path,.curve .line{stroke-dashoffset:0}.curve .area{opacity:1}}
+
+/* DARK THEME: overrides the light base. Gold hero stays as the one bright block. */
+:root{--ink:#141416;--ink2:#1b1b1e;--ink3:#242427;--line:#333336;--line2:#4a4a4e;--txt:#e9e8e3;--mute:#a3a29c}
+body{background:var(--ink);color:var(--txt)}
+.label{color:var(--mute)}.label b{color:var(--txt)}
+.hero-main .label{color:#4a4840}.hero-main .label b{color:var(--black)}
+.btn{border-color:var(--txt);color:var(--txt)}
+.btn-black{background:var(--gold);color:var(--black);border-color:var(--gold)}
+.btn-black:hover{background:var(--black);color:var(--gold);box-shadow:5px 5px 0 var(--gold)}
+.hero .btn{border-color:var(--black);color:var(--black)}
+.hero .btn-black{background:var(--black);color:var(--white)}
+.hero .btn-black:hover{background:var(--white);color:var(--black);box-shadow:5px 5px 0 var(--black)}
+.hero .btn-line:hover{background:var(--black);color:var(--gold)}
+/* header */
+header.top{background:var(--ink);border-bottom-color:var(--line)}
+header.top .lockup,.on-dark{--mk-e:#fff}
+.hero-main{color:var(--black)}
+header.top .words{border-color:var(--line2)}header.top .w1{color:var(--white)}header.top .w2{color:var(--gold)}
+.menu a:hover{background:var(--gold);color:var(--black)}
+.menu a.cur::after{background:var(--gold)}
+.menu .cta a{background:var(--gold);color:var(--black)}
+.menu .cta a:hover{background:var(--white)}
+.burger{color:var(--txt)}
+.status{background:#0c0c0d;border-bottom:1px solid var(--line)}
+/* stats + sections */
+.stats{border-bottom-color:var(--line)}
+.stat{border-right-color:var(--line)}.stat:first-child{border-left-color:var(--line)}
+.stat b{color:var(--white)}
+.stat .ruler{background:repeating-linear-gradient(90deg,var(--gold) 0 1px,transparent 1px 8px)}
+section{border-bottom-color:var(--line)}
+.idx{border-color:var(--line2)}.idx div+div{border-top-color:var(--line2)}
+.idx .no{background:var(--gold);color:var(--black)}
+.sh p{color:var(--mute)}
+.grid-paper{background-color:var(--ink2);background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px)}
+.stamp,.hero-side .stamp{background:rgba(229,57,28,.1);mix-blend-mode:normal}
+.hero .stamp{background:rgba(255,255,255,.35);mix-blend-mode:multiply}
+/* about */
+.years{border-top-color:var(--line2)}
+.values{border-top-color:var(--line2)}.values li{border-bottom-color:var(--line)}
+.values li>span{color:var(--gold)}
+.values li:hover{background:linear-gradient(90deg,rgba(242,201,53,.12),transparent)}
+.values p{color:var(--mute)}
+/* services */
+.svc{background:var(--ink);border-top-color:var(--line2)}
+.svc-row{border-bottom-color:var(--line)}
+.svc-row::before{background:var(--gold)}
+.svc-row:hover,.svc-row:hover h3{color:var(--black)}
+.svc-row:hover .label{color:#4a4840}
+.svc-row:hover .go{border-color:var(--black);color:var(--black)}
+/* plants */
+.plants-grid{border-color:var(--line2);box-shadow:10px 10px 0 #000;background:var(--ink)}
+th{background:#0c0c0d}
+td{border-bottom-color:var(--line)}
+tbody tr:hover{background:var(--ink3)}
+tbody tr.on{background:var(--gold);color:var(--black)}
+.cap{background:rgba(255,255,255,.12)}.cap i{background:var(--txt)}
+tr.on .cap{background:rgba(28,28,30,.2)}tr.on .cap i{background:var(--black)}
+tfoot td{background:#0c0c0d}
+.tag{border-color:currentColor}
+.tag.op{background:var(--txt);color:var(--black);border-color:var(--txt)}
+tr.on .tag.op{background:var(--black);color:var(--white);border-color:var(--black)}
+.map{border-left-color:var(--line2)}
+.map-info{background:var(--ink3);border-top-color:var(--line2)}
+.map-info p{color:var(--mute)}
+.map svg [stroke="#1c1c1e"]{stroke:#cfcdc6}
+#dots circle{fill:#e9e8e3;opacity:.3}
+.map svg text{fill:#8f8e88}
+.pin text{fill:var(--txt)}
+.pin.on .core{fill:var(--white)}
+/* process */
+.steps{border-color:var(--line)}
+.step{border-color:var(--line)}
+.step:not(:last-child)::after{background:var(--ink);border-color:var(--line2);color:var(--gold)}
+.step .n{-webkit-text-stroke-color:var(--gold)}
+.step:hover{color:var(--black)}.step:hover .n{color:var(--black);-webkit-text-stroke-color:var(--black)}
+.step p{color:var(--mute)}.step:hover p{color:#2c2c2a}
+/* sustainability + footer go deeper than the page */
+.sustain,footer{background:#0c0c0d}
+/* news */
+.news-list{border-top-color:var(--line2)}
+.news-row{border-bottom-color:var(--line)}
+.news-row p{color:var(--mute)}
+.thumb{border-color:var(--line2)}
+.news-row:hover .thumb{box-shadow:6px 6px 0 var(--gold)}
+/* contact */
+.cdetails{border-top-color:var(--line2)}.cdetails li{border-bottom-color:var(--line)}
+form{background:var(--ink3);border-color:var(--line2)}
+label{color:var(--mute)}
+input,select,textarea{color:var(--txt);border-bottom-color:var(--line2)}
+select option{background:var(--ink3);color:var(--txt)}
+input::placeholder,textarea::placeholder{color:#6d6c68}
+.ok{color:var(--black)}
+.demo-note,.demo-badge{border-color:#000}
+@media (max-width:1100px){.hero-side{border-top-color:var(--black)}.map{border-top-color:var(--line2)}}
+@media (max-width:760px){
+  .menu{background:var(--ink);border-bottom-color:var(--line)}.menu a{border-top-color:var(--line)}
+  .stat{border-bottom-color:var(--line)}.stat:nth-child(3){border-left-color:var(--line)}
+  .plants-grid,form{box-shadow:6px 6px 0 #000}
+}
 </style>
 </head>
 <body>
@@ -581,7 +680,7 @@ footer{background:var(--black);color:#bdbcb6;overflow:hidden}
       <a class="news-row rv" href="#news">
         <span class="label"><b>Sep 2026</b><br>Community<br><span class="dtag" style="margin:6px 0 0">Placeholder story</span></span>
         <div><h3>Gombe mini-grids power 40 schools and clinics</h3></div>
-        <div class="thumb"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#f4f2ec"/><g stroke="#1c1c1e" stroke-width="3" fill="none"><path d="M160 20 L130 190 M160 20 L190 190 M140 70 H180 M125 120 H195 M135 70 L185 120 M185 70 L135 120"/><path d="M0 60 Q80 90 160 60 T320 60"/></g></svg></div>
+        <div class="thumb"><svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice"><rect width="320" height="200" fill="#242427"/><g stroke="#f2c935" stroke-width="3" fill="none"><path d="M160 20 L130 190 M160 20 L190 190 M140 70 H180 M125 120 H195 M135 70 L185 120 M185 70 L135 120"/><path d="M0 60 Q80 90 160 60 T320 60"/></g></svg></div>
       </a>
     </div>
   </div>
@@ -632,7 +731,7 @@ footer{background:var(--black);color:#bdbcb6;overflow:hidden}
         <p>Independent power producer. Gas, solar and storage plants across Nigeria.</p><p style="margin-top:12px"><span class="dtag" style="margin:0">Demo website concept</span></p>
       </div>
       <div><h5>Company</h5><ul><li><a href="#about">About us</a></li><li><a href="#sustainability">Sustainability</a></li><li><a href="#news">News</a></li><li><a href="#contact">Careers</a></li></ul></div>
-      <div><h5>Services</h5><ul><li><a href="#services">Gas generation</a></li><li><a href="#services">Solar &amp; renewables</a></li><li><a href="#services">Hybrid &amp; storage</a></li><li><a href="#services">Transmission &amp; EPC</a></li></ul></div>
+      <div><h5>Services</h5><ul><li><a href="#services">Gas generation</a></li><li><a href="#services">Solar &amp; renewables</a></li><li><a href="#services">Hybrid &amp; storage</a></li><li><a href="#services">Transmission &amp; grid</a></li></ul></div>
       <div><h5>Contact</h5><ul><li>Head office, Abuja (placeholder)</li><li>+234 000 000 0000</li><li>info@eldovpower.com</li></ul></div>
     </div>
     <div class="titleblock">
