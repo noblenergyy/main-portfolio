@@ -423,6 +423,24 @@ input::placeholder,textarea::placeholder{color:#6d6c68}
   .stat{border-bottom-color:var(--line)}.stat:nth-child(3){border-left-color:var(--line)}
   .plants-grid,form{box-shadow:6px 6px 0 #000}
 }
+/* WHITE ACCENTS: a few small white surfaces so the dark theme isn't flat */
+.stats{background:var(--white);color:var(--black);border-bottom-color:var(--black)}
+.stats .label{color:var(--grey)}
+.stat{border-right-color:var(--soft)}.stat:first-child{border-left-color:var(--soft)}
+.stat b{color:var(--black)}
+.stat .ruler{background:repeating-linear-gradient(90deg,var(--black) 0 1px,transparent 1px 8px)}
+.map-info{background:var(--white);color:var(--black)}
+.map-info p,.map-info .label{color:var(--grey)}
+form{background:var(--white);color:var(--black);border-color:var(--white)}
+form label{color:var(--grey)}
+form input,form select,form textarea{color:var(--black);border-bottom-color:var(--black)}
+form select option{background:var(--white);color:var(--black)}
+form .btn-black{background:var(--black);color:var(--white);border-color:var(--black)}
+form .btn-black:hover{background:var(--gold);color:var(--black);box-shadow:5px 5px 0 var(--black)}
+.sh h2,.svc-row h3,.news-row h3{color:var(--white)}
+.svc-row:hover h3{color:var(--black)}
+.step:not(:last-child)::after{background:var(--white);color:var(--black);border-color:var(--white)}
+@media (max-width:760px){.stat{border-bottom-color:var(--soft)}.stat:nth-child(3){border-left-color:var(--soft)}}
 </style>
 </head>
 <body>
