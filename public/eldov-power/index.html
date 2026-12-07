@@ -215,19 +215,6 @@ tfoot td.mwc b{color:var(--gold)}
 .news-row:hover .thumb{box-shadow:6px 6px 0 var(--black);transform:translate(-3px,-3px)}
 .thumb svg{width:100%;height:100%;display:block}
 
-/* GROUP */
-.group{display:grid;grid-template-columns:1fr 1fr;border-bottom:1.5px solid var(--black)}
-.group a{padding:70px 48px;display:flex;flex-direction:column;justify-content:space-between;min-height:360px;position:relative;overflow:hidden}
-.group a:first-child{background:var(--gold);padding-left:var(--edge)}
-.group a:last-child{background:var(--black);color:var(--white);padding-right:var(--edge)}
-.group h3{font-size:clamp(2.6rem,5vw,4.6rem);margin:18px 0}
-.group p{max-width:460px;position:relative}
-.group a:last-child p{color:#bdbcb6}
-.group a:last-child .label{color:var(--gold)}
-.group .bigmark{position:absolute;right:-40px;bottom:-60px;height:340px;width:auto;opacity:.12;transition:transform .5s}
-.group a:hover .bigmark{transform:rotate(-6deg) scale(1.05)}
-.arr{font-family:var(--mono);font-size:.8rem;text-transform:uppercase;margin-top:28px;position:relative}
-.group a:hover .arr{text-decoration:underline;text-underline-offset:5px}
 
 /* CONTACT */
 .cdetails{list-style:none;border-top:1.5px solid var(--black)}
@@ -311,7 +298,6 @@ footer{background:var(--black);color:#bdbcb6;overflow:hidden}
   .plants-grid{grid-template-columns:1fr}.map{border-left:0;border-top:1.5px solid var(--black)}
   .steps{grid-template-columns:1fr 1fr}.step::after{display:none}
   .news-row{grid-template-columns:1fr 200px;gap:14px 30px}.news-row .label{grid-column:1/-1}
-  .group{grid-template-columns:1fr}.group a{padding:56px 32px!important}
   .foot{grid-template-columns:1fr 1fr}
   .titleblock{grid-template-columns:1fr 1fr}
   .titleblock div{border-bottom:1px solid #4a4a4d}
@@ -359,7 +345,7 @@ footer{background:var(--black);color:#bdbcb6;overflow:hidden}
     <div class="cell hide-sm">Fleet <b id="mw2">412 MW</b></div>
     <div class="cell hide-md">6 sites online</div>
     <div class="cell hide-sm">Abuja <b id="clock">--:--</b> WAT</div>
-    <div class="cell push hide-md">A member of the Eldov group: <a href="https://eldov.org" target="_blank" rel="noopener">Eldov Transnational ↗</a></div>
+    <div class="cell push hide-md">Eldov Power Limited / Independent power producer</div>
   </div>
 </div>
 
@@ -432,7 +418,7 @@ footer{background:var(--black);color:#bdbcb6;overflow:hidden}
   </div>
 </div>
 
-<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"><span>Gas generation</span><span>Solar farms</span><span>Battery storage</span><span>Transmission</span><span>Engineering + construction</span><span>Mini-grids</span></div></div>
+<div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"><span>Gas generation</span><span>Solar farms</span><span>Battery storage</span><span>Transmission</span><span>Grid connection</span><span>Mini-grids</span></div></div>
 
 <!-- STATS -->
 <div class="stats">
@@ -450,13 +436,13 @@ footer{background:var(--black);color:#bdbcb6;overflow:hidden}
     <div class="sh rv">
       <span class="stamp">Demo copy<small>For review</small></span>
       <div class="idx"><span class="no">01</span><div><span>About us</span><span>01/07</span></div></div>
-      <h2 class="cond">An engineering company that moved into power.</h2>
+      <h2 class="cond">A Nigerian power company, built to generate.</h2>
     </div>
     <div class="cols">
       <div class="spacer"></div>
       <div class="about-text rv">
-        Eldov Power Limited was set up by the team behind Eldov Transnational Services, which has spent years building roads, boreholes, bridges and electrical works for federal and state clients. We use that experience to plan, build and operate power plants, and we stay on as the operator once they are running.
-        <div class="years"><b class="cond">15+</b><span class="label">Years of Eldov engineering work in Nigeria <span class="dtag">To confirm</span></span></div>
+        Eldov Power Limited is an independent power producer. We develop, build, own and operate power plants across Nigeria, and we sell the electricity they make to the grid, to distribution companies and to large users. We do not hand plants over once they are built. We run them for the long term.
+        <div class="years"><b class="cond">15+</b><span class="label">Years of combined experience in Nigerian power generation <span class="dtag">To confirm</span></span></div>
       </div>
       <ul class="values rv">
         <li><span>A.</span><div><h4>Reliability</h4><p>Our control room watches every plant day and night, and maintenance is planned around outages, not after them.</p></div></li>
@@ -484,7 +470,7 @@ footer{background:var(--black);color:#bdbcb6;overflow:hidden}
       <a class="svc-row rv" href="#plants"><span class="label">Gas / CCGT + OCGT</span><h3 class="cond">Gas-fired generation</h3><p>Combined-cycle and open-cycle gas turbine plants. They supply the national grid all day and add extra power when demand peaks in the evening.</p><span class="go">→</span></a>
       <a class="svc-row rv" href="#sustainability"><span class="label">Solar / Utility + mini-grid</span><h3 class="cond">Solar &amp; renewables</h3><p>Large solar farms in the north, and mini-grids for towns and markets that the grid does not reach.</p><span class="go">→</span></a>
       <a class="svc-row rv" href="#plants"><span class="label">Storage / Commercial supply</span><h3 class="cond">Hybrid &amp; storage</h3><p>Solar panels and batteries with gas backup, for factories and estates that cannot afford to lose power.</p><span class="go">→</span></a>
-      <a class="svc-row rv" href="#contact"><span class="label">Grid / EPC contracts</span><h3 class="cond">Transmission &amp; EPC</h3><p>We build substations and transmission lines, and we take on full engineering, procurement and construction contracts for other developers.</p><span class="go">→</span></a>
+      <a class="svc-row rv" href="#contact"><span class="label">Grid / Evacuation</span><h3 class="cond">Transmission &amp; grid connection</h3><p>We build and run the substations and lines that carry power from our plants into the national grid and to the customers we supply directly.</p><span class="go">→</span></a>
     </div>
   </div>
 </section>
@@ -537,7 +523,7 @@ footer{background:var(--black);color:#bdbcb6;overflow:hidden}
     <div class="steps rv">
       <div class="step"><span class="n">1</span><h4>Develop</h4><p>We choose the site, test feasibility, and secure permits and a grid connection.</p></div>
       <div class="step"><span class="n">2</span><h4>Finance</h4><p>We raise funding from Nigerian banks and international lenders.</p></div>
-      <div class="step"><span class="n">3</span><h4>Build</h4><p>Our own engineers design and build the plant.</p></div>
+      <div class="step"><span class="n">3</span><h4>Build</h4><p>Our project team designs and builds the plant.</p></div>
       <div class="step"><span class="n">4</span><h4>Operate</h4><p>We run the plant from our Abuja control room and maintain it on a set schedule.</p></div>
       <div class="step"><span class="n">5</span><h4>Upgrade</h4><p>We replace ageing equipment and add solar or batteries where they make sense.</p></div>
     </div>
@@ -601,27 +587,6 @@ footer{background:var(--black);color:#bdbcb6;overflow:hidden}
   </div>
 </section>
 
-<!-- GROUP -->
-<div class="group">
-  <a href="https://eldov.org" target="_blank" rel="noopener">
-    <div>
-      <span class="label"><b>Sister company</b> / Engineering + construction</span>
-      <h3 class="cond">Eldov Transnational</h3>
-      <p>Our sister company, Eldov Transnational Services Limited, is a Nigerian engineering firm working in civil, electrical, mechanical and water projects. Its engineers support our construction work.</p>
-    </div>
-    <span class="arr">Visit eldov.org ↗</span>
-  </a>
-  <a href="#top" class="on-dark">
-    <svg class="bigmark" viewBox="45 20 575 580" aria-hidden="true"><use href="#ep"/></svg>
-    <div>
-      <span class="label">You are here / Power generation</span>
-      <h3 class="cond">Eldov Power</h3>
-      <p>Gas, solar, storage and transmission. Part of the Eldov group.</p>
-    </div>
-    <span class="arr">Back to top ↑</span>
-  </a>
-</div>
-
 <!-- CONTACT -->
 <section id="contact" class="grid-paper">
   <div class="wrap">
@@ -636,8 +601,8 @@ footer{background:var(--black);color:#bdbcb6;overflow:hidden}
     <div class="cols">
       <div class="spacer"></div>
       <ul class="cdetails rv">
-        <li><span class="label">Head office</span><strong>7 Bwari Close, Garki Area 8, FCT Abuja, Nigeria</strong></li>
-        <li><span class="label">Phone</span><strong>+234 817 977 7779</strong></li>
+        <li><span class="label">Head office <span class="dtag">Placeholder</span></span><strong>Head office address, Abuja, Nigeria</strong></li>
+        <li><span class="label">Phone <span class="dtag">Placeholder</span></span><strong>+234 000 000 0000</strong></li>
         <li><span class="label">Email <span class="dtag">Placeholder</span></span><strong>info@eldovpower.com</strong></li>
         <li><span class="label">Control room <span class="dtag">Demo</span></span><strong>Open 24 hours</strong></li>
       </ul>
@@ -664,16 +629,16 @@ footer{background:var(--black);color:#bdbcb6;overflow:hidden}
           <svg viewBox="45 20 575 580"><use href="#ep"/></svg>
           <span class="words"><span class="w1">ELDOV</span><span class="w2">POWER LIMITED</span></span>
         </a>
-        <p>Power generation in Nigeria. A member of the Eldov group.</p><p style="margin-top:12px"><span class="dtag" style="margin:0">Demo website concept</span></p>
+        <p>Independent power producer. Gas, solar and storage plants across Nigeria.</p><p style="margin-top:12px"><span class="dtag" style="margin:0">Demo website concept</span></p>
       </div>
       <div><h5>Company</h5><ul><li><a href="#about">About us</a></li><li><a href="#sustainability">Sustainability</a></li><li><a href="#news">News</a></li><li><a href="#contact">Careers</a></li></ul></div>
       <div><h5>Services</h5><ul><li><a href="#services">Gas generation</a></li><li><a href="#services">Solar &amp; renewables</a></li><li><a href="#services">Hybrid &amp; storage</a></li><li><a href="#services">Transmission &amp; EPC</a></li></ul></div>
-      <div><h5>Contact</h5><ul><li>7 Bwari Close, Garki Area 8, Abuja</li><li>+234 817 977 7779</li><li>info@eldovpower.com</li></ul></div>
+      <div><h5>Contact</h5><ul><li>Head office, Abuja (placeholder)</li><li>+234 000 000 0000</li><li>info@eldovpower.com</li></ul></div>
     </div>
     <div class="titleblock">
       <div><small>Company</small><b>Eldov Power Limited</b></div>
       <div><small>Head office</small><b>Abuja, FCT</b></div>
-      <div><small>Group</small><b>Eldov</b></div>
+      <div><small>Type</small><b>Independent power producer</b></div>
       <div><small>Status</small><b>Demo / for review</b></div>
       <div><small>Capacity</small><b>650 MW</b></div>
     </div>
